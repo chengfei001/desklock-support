@@ -24,6 +24,6 @@
 
 A restroom break, a water refill, or a quick meeting can leave your work visible. Wear your Apple Watch or take your iPhone with you, and your Mac locks automatically when you step away. If you find the Mac still unlocked, you can also tap **Lock Mac** from a paired iPhone or Apple Watch while the connection is available. The watch relays through the paired iPhone.
 
-[免费下载 Mac 版 · Free Mac download](./DeskLock-1.0.0-35-macOS-notarized.zip) · [完整产品说明与截图 · Product guide and screenshots](https://chengfei001.github.io/desklock-support/support.html) · [隐私政策 · Privacy policy](https://chengfei001.github.io/desklock-support/privacy.html)
+[免费下载 Mac 版 · Free Mac download](./DeskLock-1.0.0-72-macOS-notarized.zip) · [完整产品说明与截图 · Product guide and screenshots](https://chengfei001.github.io/desklock-support/support.html) · [隐私政策 · Privacy policy](https://chengfei001.github.io/desklock-support/privacy.html)
 
 macOS 14 或更新版本。iPhone 和 Apple Watch 伴侣正在准备上架。界面截图使用示例数据。
