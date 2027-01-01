@@ -26,4 +26,4 @@ A restroom break, a water refill, or a quick meeting can leave your work visible
 
 [免费下载 Mac 版 · Free Mac download](./DeskLock-1.0.0-72-macOS-notarized.zip) · [完整产品说明与截图 · Product guide and screenshots](https://chengfei001.github.io/desklock-support/support.html) · [隐私政策 · Privacy policy](https://chengfei001.github.io/desklock-support/privacy.html)
 
-macOS 14 或更新版本。iPhone 和 Apple Watch 伴侣正在准备上架。界面截图使用示例数据。
+macOS 14 或更新版本。[Mac 1.0.0（构建 72）](https://github.com/chengfei001/desklock-support/releases/tag/v1.0.0) 配合 [App Store 上的 iPhone 和 Apple Watch 版](https://apps.apple.com/app/id6838618735) 使用。界面截图使用示例数据。
